@@ -40,3 +40,20 @@ When Snowflake came up in a conversation about a team's data tools, I built a sm
 This extended my application work into warehouse aggregation, explicit data-quality checks, compute-cost decisions, and independent validation of analytical results. Developing locally before testing against my Snowflake trial helped separate calculation errors from platform setup issues.
 
 [Snowflake: motivation, approach, and lessons](Snowflake.md)
+
+## How my engineering judgment has grown
+
+Across these projects, I have taken on more of the path between a user's request and a result they can trust.
+
+| Area of growth | Evidence in my work | What I learned |
+|---|---|---|
+| From screens to application behavior | React forms, relational APIs, and GraphQL mutations | An interface depends on clear data contracts, validation, and predictable updates. |
+| From request handling to ongoing work | PulseCheck schedules, workers, and completion hooks | Background execution needs explicit coordination and ways to inspect what happened. |
+| From model output to evaluated output | NewsLens extraction, comparison, grading, and labeled examples | Breaking a workflow into stages makes its responsibilities and evaluation points clearer. |
+| From charts to trustworthy calculations | Snowflake period comparisons, loader checks, and independent Python reconciliation | Business definitions and data quality are part of correctness, alongside the SQL. |
+| From a passing test to a useful test | A deliberately broken query initially passed on a slice without cancelled orders | Test data must contain the conditions that would reveal the mistake. |
+| From tool familiarity to operating decisions | Snowflake warehouse suspension, read-only access, and query tags | Cost, access, and observability belong in the application design. |
+
+The Snowflake project brought these lessons together: define the question, make assumptions visible, validate the data, and check the result independently. My next step is to carry that approach into a recurring analytics workflow with a visible history of successful and failed runs.
+
+[Next big thing: a reliable analytics workflow](Next.md)

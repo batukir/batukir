@@ -45,6 +45,12 @@ One deliberately broken query initially escaped detection because the selected t
 
 Run and document the included lab worksheets, inspect real query timings and result-cache reuse, and try database cloning for safe experiments. Time Travel and cloning are learning topics in the repository, not features already used by the app. Authentication would be needed before using real data.
 
+## How this changed my approach
+
+I now have a concrete example of why business definitions, data constraints, and test fixtures need to be designed together. A correct-looking chart can still rest on an unfair comparison or a duplicated join. For my next analytics project, I would define those failure cases early and make the last verified data state visible to the user.
+
+[How this fits my growth](Journey.md#how-my-engineering-judgment-has-grown) · [Planned next step](Next.md)
+
 ## References
 
 - [Project background, architecture, recorded tests, and lessons](https://github.com/batukir/snowflake-business-insights-dashboard/blob/main/README.md)

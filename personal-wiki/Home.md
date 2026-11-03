@@ -25,6 +25,16 @@ I'm Batu, a full-stack engineer based in New Jersey. I build web applications th
 
 **Design around background work.** PulseCheck moves network checks into a worker queue and uses schedules, hooks, and database aggregation to coordinate recurring tasks.
 
+## What I learned recently
+
+Building the [Snowflake dashboard](Snowflake.md) extended my work from presenting data to checking whether its conclusions hold up. I learned to define comparison rules before coding, validate uniqueness explicitly, compare SQL totals with independent calculations, and use test data that exposes mistakes. Warehouse costs, access, and query visibility became part of the design too.
+
+## Next big thing
+
+A planned next step is a **reliable analytics workflow**: scheduled data loads, quality checks, reconciled metrics, and a dashboard that shows when its data was last verified. It brings together the background processing I explored in PulseCheck and the analytical validation I practiced with Snowflake.
+
+[The plan and how I would measure progress](Next.md) · [How my engineering judgment has grown](Journey.md#how-my-engineering-judgment-has-grown)
+
 ## Explore
 
 [Project details](Projects.md) · [Technical skills](Skills.md) · [Development journey](Journey.md) · [All repositories](Repositories.md) · [Code references](Sources.md)
