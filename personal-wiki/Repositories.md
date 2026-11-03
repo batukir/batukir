@@ -33,6 +33,7 @@ For a quick introduction, start with [NewsLens](https://github.com/batukir/llm-a
 | [redux-dashboard](https://github.com/batukir/redux-dashboard) | React/Redux dashboard with Nivo charts and sales/customer/product views. |
 | [shapesform-perl-script](https://github.com/batukir/shapesform-perl-script) | Perl CGI geometry form and calculation exercises. |
 | [shop-stripe-app](https://github.com/batukir/shop-stripe-app) | Next.js commerce starter with Stripe and Sanity dependencies. |
+| [snowflake-business-insights-dashboard](https://github.com/batukir/snowflake-business-insights-dashboard) | Sales analytics with Snowflake, a Python API, explicit comparison rules, and independent revenue validation. [Project context](Snowflake.md). |
 | [social-media-app](https://github.com/batukir/social-media-app) | React social interfaces and an Express/Mongoose authentication backend. |
 | [tensorflow.js](https://github.com/batukir/tensorflow.js) | Browser webcam object detection with pretrained COCO-SSD inference. |
 | [tripcoach](https://github.com/batukir/tripcoach) | React travel interface with preference-driven Leaflet maps. |

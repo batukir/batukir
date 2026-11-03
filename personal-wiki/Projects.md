@@ -1,6 +1,16 @@
 # Selected projects
 [Overview](Home.md) · [Skills](Skills.md) · [All repositories](Repositories.md)
 
+## Snowflake Business Insights Dashboard
+
+**Business rules, analytical SQL, and data validation**
+
+I built this after Snowflake came up in a conversation about a team's data tools, to learn how it fits into a complete application. Starting from a vague sales request, I defined fair period comparisons and explicit behavior for declining and new products. Snowflake aggregates the data, the Python API applies business rules, and the dashboard presents the results.
+
+I developed against a local preview, compared SQL results with independent Python calculations, and then checked the app against my Snowflake trial. The project uses synthetic data and explores warehouse costs, data-quality checks, query visibility, and setup pitfalls.
+
+[Motivation, approach, and lessons](Snowflake.md) · [Repository and setup](https://github.com/batukir/snowflake-business-insights-dashboard)
+
 ## NewsLens
 
 **AI workflows, source-aware analysis, and evaluation**

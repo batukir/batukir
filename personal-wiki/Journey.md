@@ -32,3 +32,11 @@ NewsLens brings my application engineering background into LLM workflows. It sep
 My current focus is bringing models into applications with clear responsibilities, structured data, and ways to inspect their output. Retrieval, agent memory, and graph-based control flow are part of that direction.
 
 [NewsLens](https://github.com/batukir/llm-agent-news-contradiction-detector) · [LangGraph work](https://github.com/batukir/LangGraph-workshop)
+
+## Learning a data platform through an application
+
+When Snowflake came up in a conversation about a team's data tools, I built a small sales dashboard to understand it through use. The work began with defining the request: what counts as declining revenue, which periods can be compared fairly, and how to represent new products or missing history.
+
+This extended my application work into warehouse aggregation, explicit data-quality checks, compute-cost decisions, and independent validation of analytical results. Developing locally before testing against my Snowflake trial helped separate calculation errors from platform setup issues.
+
+[Snowflake: motivation, approach, and lessons](Snowflake.md)

@@ -10,6 +10,7 @@ I'm Batu, a full-stack engineer based in New Jersey. I build web applications th
 
 | Project | Engineering focus |
 |---|---|
+| [Snowflake Business Insights](Snowflake.md) | Turning an ambiguous sales request into explicit business rules, Snowflake aggregations, and independently verified revenue calculations. |
 | [NewsLens](https://github.com/batukir/llm-agent-news-contradiction-detector) | News comparison through separate claim extraction, comparison, and grading stages, with quoted sources and an evaluation harness. |
 | [PulseCheck](https://github.com/batukir/pulsecheck) | Scheduled HTTP checks through Django, Redis, and django-q2, with task hooks, digest generation, and queue inspection. |
 | [Football Clubs](https://github.com/batukir/football-clubs-react-django) | React forms and tables connected to a Django REST API, with relational models and nested response data. |
