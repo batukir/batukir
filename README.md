@@ -2,7 +2,7 @@
 
 **Full Stack Developer at Colgate-Palmolive · React & Python/Django · AI/LLM systems**
 
-I'm Batuhan Kir, based in New Jersey. I build enterprise data applications supporting Supply Chain and Global Technology at Colgate-Palmolive, working across React, Django, and graph data platforms. I also explore AI systems through agent workflows, retrieval, and evaluation.
+I'm Batu Kir, based in New Jersey. I build enterprise data applications supporting Supply Chain and Global Technology at Colgate-Palmolive, working across React, Django, and graph data platforms. I also explore AI systems through agent workflows, retrieval, and evaluation.
 
 [Portfolio](https://batu-portfolio-nu.vercel.app/) · [Personal wiki](https://github.com/batukir/batukir/blob/main/personal-wiki/Home.md) · [LinkedIn](https://www.linkedin.com/in/batuhankir/) · [Email me for my resume](mailto:batukir.pro@gmail.com?subject=Resume%20request)
 
