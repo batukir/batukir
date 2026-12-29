@@ -1,10 +1,17 @@
 # Hi, I'm Batu 👋
 
-**Full-stack engineer · React & Python/Django · AI/LLM systems**
+**Full Stack Developer at Colgate-Palmolive · React & Python/Django · AI/LLM systems**
 
-I'm Batuhan Kir, based in New Jersey. I build web applications with React, Django, and FastAPI, and explore AI systems through agent workflows, retrieval, and evaluation.
+I'm Batuhan Kir, based in New Jersey. I build enterprise data applications supporting Supply Chain and Global Technology at Colgate-Palmolive, working across React, Django, and graph data platforms. I also explore AI systems through agent workflows, retrieval, and evaluation.
 
-[Portfolio](https://batu-portfolio-nu.vercel.app/) · [Personal wiki](https://github.com/batukir/batukir/blob/main/personal-wiki/Home.md) · [LinkedIn](https://www.linkedin.com/in/batuhankir/) · [Email](mailto:batukir.pro@gmail.com)
+[Portfolio](https://batu-portfolio-nu.vercel.app/) · [Personal wiki](https://github.com/batukir/batukir/blob/main/personal-wiki/Home.md) · [LinkedIn](https://www.linkedin.com/in/batuhankir/) · [Email me for my resume](mailto:batukir.pro@gmail.com?subject=Resume%20request)
+
+## Experience
+
+- **Full Stack Developer · Colgate-Palmolive** — Dec 2026–Present · Piscataway, NJ
+  Enterprise Data Applications team in Global IT, supporting Supply Chain and Global Technology applications.
+- **AI Product Engineer (Freelance) · Zendora.io** — Aug 2026–Present
+- **Software Engineer II → Software Engineer III · DataPassports Corp.** — Jan 2022–Jun 2026
 
 ## Selected projects
 
