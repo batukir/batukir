@@ -31,3 +31,5 @@ I'm Batu Kir and I live in New Jersey. At Colgate I build data tools for Supply 
 My [personal wiki](https://github.com/batukir/batukir/blob/main/personal-wiki/Home.md) collects my projects and skills, with links straight to the code.
 
 [Projects](https://github.com/batukir/batukir/blob/main/personal-wiki/Projects.md) · [Skills](https://github.com/batukir/batukir/blob/main/personal-wiki/Skills.md) · [How I got here](https://github.com/batukir/batukir/blob/main/personal-wiki/Journey.md) · [All my repos](https://github.com/batukir/batukir/blob/main/personal-wiki/Repositories.md)
+
+B.S. and M.S. in Computer Science, Rowan University 4+1 accelerated program.
