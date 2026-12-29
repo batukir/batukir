@@ -32,4 +32,6 @@ My [personal wiki](https://github.com/batukir/batukir/blob/main/personal-wiki/Ho
 
 [Projects](https://github.com/batukir/batukir/blob/main/personal-wiki/Projects.md) · [Skills](https://github.com/batukir/batukir/blob/main/personal-wiki/Skills.md) · [How I got here](https://github.com/batukir/batukir/blob/main/personal-wiki/Journey.md) · [All my repos](https://github.com/batukir/batukir/blob/main/personal-wiki/Repositories.md)
 
-B.S. and M.S. in Computer Science, Rowan University 4+1 accelerated program.
+B.S. and M.S. in Computer Science, Rowan University 4+1 accelerated program. Concentration in Software Engineering, minor in Mathematics. Magna Cum Laude.
+
+Coursework I still use: cloud computing, artificial intelligence, computer vision, information visualization, computer networks, advanced web programming, human computer interaction, software engineering, algorithms, and databases.
