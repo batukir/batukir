@@ -10,7 +10,7 @@ I'm Batuhan Kir, based in New Jersey. I build enterprise data applications suppo
 
 - **Full Stack Developer · Colgate-Palmolive** — Dec 2026–Present · Piscataway, NJ
   Enterprise Data Applications team in Global IT, supporting Supply Chain and Global Technology applications.
-- **AI Product Engineer (Freelance) · Zendora.io** — Aug 2026–Present
+- **AI Product Engineer (Freelance) · Zendora.io** — Aug 2026–Dec 2026
 - **Software Engineer II → Software Engineer III · DataPassports Corp.** — Dec 2021–Jun 2026
 
 ## Selected projects
